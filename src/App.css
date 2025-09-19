@@ -1,0 +1,539 @@
+* {
+    
+    color: white;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  .body{
+    position: relative;
+    z-index: 1;
+    color: white;
+    
+    
+  }
+  
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+    margin-top: 2rem;
+    margin-bottom: 7rem;
+    height: 50px;
+    width: 100%;
+    overflow: hidden;
+    
+  }
+  
+  @keyframes fade {
+    0%{
+      transform: translateY(-100%);
+      opacity: 0;
+    }
+    100%{
+       transform: translateY(0);
+       opacity: 1;
+    }
+
+  }
+  .logo {
+    font-size: 2rem;
+    height: 50px;
+    padding-left: 4rem;
+    animation: fadeInb 2s ease-in-out forwards;
+    animation-delay: 1s;
+    overflow: hidden;
+    opacity: 0;
+    
+    
+  }
+  
+  .menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    border: 1px solid rgb(102, 97, 97);
+    border-radius: 40px;
+    padding: 0.5rem 1rem;
+    animation: fadeInb 2s ease-in-out forwards
+  }
+  
+  /* 1) Keyframes pour un simple fondu (fade‑in) */
+@keyframes fadeInb {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+  .conn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    color: black;
+    border-radius: 40px;
+    height: 50px;
+    padding: 0 1rem;
+    font-weight: bold;
+    animation: fadeInb 1s ease-in-out forwards;
+    animation-delay: 0.5s;
+    opacity: 0;
+  }
+  
+  .connt {
+    margin-right: 0.5rem;
+    background-color: white;
+    
+  }
+  
+  .right-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .burger {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+  
+  /* Responsive breakpoint */
+  @media (max-width: 768px) {
+    .menu {
+      display: none;
+      position: absolute;
+      top: 60px;
+      left: 0;
+      right: 0;
+      background-color: black;
+      flex-direction: column;
+      gap: 1rem;
+      padding: 1rem;
+      border: none;
+    }
+  
+    .menu.open {
+      display: flex;
+    }
+  
+    .burger {
+      display: block;
+    }
+  
+    .conn {
+      padding: 0 0.5rem;
+      font-size: 0.9rem;
+    }
+  }
+  
+
+
+.section{
+  display: flex;
+  width: 100%;
+  height: 100%;
+}
+.sectionx{
+
+  height: 100%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10rem;
+}
+
+.text {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-left: 5rem;
+  gap: 4rem;
+ 
+}
+.texth3{
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  
+}
+
+.texth3 h1{
+  padding-left: 1rem;
+  font-size: 3.5rem;
+  line-height: 1.2;
+  animation: fade-in 2s ease forwards;
+  animation-delay: 1.5s;
+  opacity: 0;
+}
+
+
+.texth3 p{
+  padding-left: 1rem;
+  width: 55%;
+  animation: fade-in 2s ease forwards;
+  animation-delay: 1.8s;
+  opacity: 0;
+}
+.texth3 h3{ 
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+ height: 4rem;
+  background-color: #1f1f1f;
+  border: 2px solid gray;
+  border-radius: 999px;
+  animation: fade-in 2s ease forwards;
+  animation-delay: 1.8s;
+  opacity: 0;
+}
+
+
+
+.buttonx{
+  display: flex;
+  width: 100%;
+  gap: 10%;
+  animation: fade-in 2s ease forwards;
+  animation-delay: 2s;
+  opacity: 0;
+}
+
+.buttonx1{
+  background-color: #1f1f1f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10rem; height: 3rem; border-radius: 50px;}
+
+.buttonx2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10rem; height: 3rem;
+  border-radius: 50px;
+  background-color: white;
+  color: black;
+}
+
+.sat{
+  margin-left: auto ;
+align-self: flex-end;
+width: 40%;
+height: 8rem;
+display: flex;
+align-items: center;
+opacity: 0;
+gap: 2rem;
+border-radius: 20px;
+background-color: #1f1f1f;
+animation: fade-in 2s ease forwards;
+  animation-delay: 2.5s;
+}
+
+
+@keyframes fade-in {
+  0%{
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  100%{
+    transform: scale(1);
+    opacity: 1;
+  }
+  
+}
+
+.sat1 h1{
+  font-size: 3rem;
+  background-color: #1f1f1f;
+}
+.sat h5{
+  background-color: #1f1f1f;
+}
+
+.satlogo{
+  font-size: 3rem;
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 1rem;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  background-color: black; /* couleur intérieure */
+  border: 8px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+  z-index: 1;
+}
+
+.satlogo::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  background: conic-gradient(
+    #ffffff 0deg,
+    #cccccc 60deg,
+    #888888 120deg,
+    #222222 180deg,
+    #888888 240deg,
+    #cccccc 300deg,
+    #ffffff 360deg
+  );
+  z-index: -1;
+}
+
+@keyframes slide-in {
+  0%{
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  100%{
+    transform:  translate(0);
+    opacity: 1;
+  }
+  
+}
+
+
+.sectiony{
+  align-self: flex-end;
+  display: flex;
+  align-items: flex-end;
+  width: 50%;
+  height: 100%;
+}
+
+.cub3{
+  justify-self: flex-end;
+  width: 40%;
+  height: 40vh;
+  
+
+  
+  margin-left: 2rem;
+  /* From https://css.glass */
+background: rgba(255, 255, 255, 0.2);
+border-radius: 20px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.3);
+animation: slide-in 2s ease forwards ;
+animation-delay: 3s;
+opacity: 0;
+}
+
+.setchart{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cub31{
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+.cub11{
+  width: 50%;
+ 
+  margin-left: 2rem;
+  
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.cub1{
+  width: 90%;
+  min-height: 400px;
+  height: auto;
+  gap: 2rem;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  /* From https://css.glass */
+background: rgba(255, 255, 255, 0.2);
+
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.3);
+animation: slide-in 2s ease forwards ;
+animation-delay: 3.5s;
+opacity: 0;
+}
+
+.cub11logo{
+  
+  border: 10px solid rgb(255, 255, 255);
+  border-radius: 50%;
+}
+.cub1logo {
+  font-size: 10rem;
+  color: #00ff88;
+  animation: rotateY180 3s ease-in-out infinite alternate;
+  transform-style: preserve-3d;
+  display: inline-block;
+  
+    border: 10px solid white;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  
+  
+  
+}
+
+@keyframes rotateY180 {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(180deg);
+  }
+}
+
+
+
+.cub2{
+  border-radius: 20px;
+  width: 90%;
+  min-height: 150px;
+  height: auto;
+  gap: 2rem;
+  justify-self: flex-end;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* ou stretch si besoin */
+  justify-content: center;
+  
+  /* From https://css.glass */
+background: rgba(255, 255, 255, 0.2);
+
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.3);
+animation: slide-in 2s ease forwards ;
+animation-delay: 3.8s;
+opacity: 0;
+   
+}
+
+
+.item {
+  min-width: 200px;
+ 
+  height: 100%;
+  margin-right: 20px;
+  background: #1e1e1e;
+  color: white;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: medium;
+}
+
+.cub2a{
+  display: flex;
+  
+  gap: 2rem;
+  height: 50%;
+  align-items: center;
+  justify-content: center;
+  
+  
+  animation: scroll 6s linear infinite;
+}
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+  
+    100% {
+      transform: translateX(-100%);
+
+    }
+  }
+
+
+.cub21{ display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  height: 50%;
+  animation: scrolls 6s linear infinite;
+   
+}
+@keyframes scrolls {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+
+
+.set1{
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.setlogo{
+  font-size: 2rem;
+  border: solid 10px white;
+  border-radius: 50%;
+  animation: rotateY180 3s ease-in-out infinite alternate;
+  transform-style: preserve-3d ;
+  display: inline-block;
+}
+
+@keyframes rotateY180 {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(180deg);
+  }
+}
+.setstat{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.setstat h5{
+  color: green;
+}
